@@ -3,12 +3,11 @@
   "name": "AFZAL",
   "role": "Full Stack Developer | GenAI Enthusiast",
   "location": "Tirunelveli, Tamilnadu",
-  "avatar": "profile/avatar.jpg",
   "about": [
     { "message": "Building Scalable Institutional Softwares", "date": "2026" },
     { "message": "Learning Data Science + AI", "date": "2026" },
     { "message": "shipped Institue Feedback Portal & KR-Production-Management", "date": "2026" },
-    { "message": "when you started/ 2026", "date": "2026" }
+    { "message": "2026", "date": "2026" }
   ],
   "stack": ["react", "node", "express", "mongodb", "python", "postgresql", "git", "docker", "java", "c", "javascript", "RAG", "Hugging face transformers", "chromadb"],
   "projects": [

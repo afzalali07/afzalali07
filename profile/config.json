@@ -1,0 +1,29 @@
+{
+  "username": "afzalali07",
+  "name": "AFZAL",
+  "role": "Full Stack Developer | GenAI Enthusiast",
+  "location": "Tirunelveli, Tamilnadu",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    { "message": "Building Scalable Institutional Softwares", "date": "2026" },
+    { "message": "Learning Data Science + AI", "date": "2026" },
+    { "message": "shipped Institue Feedback Portal & KR-Production-Management", "date": "2026" },
+    { "message": "when you started/ 2026", "date": "2026" }
+  ],
+  "stack": ["react", "node", "express", "mongodb", "python", "postgresql", "git", "docker", "java", "c", "javascript", "RAG", "Hugging face transformers", "chromadb"],
+  "projects": [
+    { "name": "KR-Mill Production Management", "url": "https://github.com/Syed-git-07/KR-Mill-Exports", "description": "Internal production management for KR Exports, built with Next.js 15, React 19, Tailwind CSS, Prisma, and MySQL", "language": "TypeScript", "tags": ["Next.js", "Prisma", "MySQL"] },
+    { "name": "Institute Feedback Portal", "url": "https://github.com/EsakkiDurai105/Eduvault-Ims-Project/tree/feature/academic-feedback", "description": "Support various types of feedbacks such as student feedback, exit surveys etc. Built using React 19, Node.js and MySQL", "language": "JavaScript", "tags": ["React", "Node.js", "MySQL"] },
+    { "name": "DocumindAI", "url": "https://github.com/afzalali07/RAG-DocumindAI", "description": "Document Q&A for PDF, Word, and Excel with exact-page citations. RAG Chat, AI Agent, and Vector Search.", "language": "Python", "tags": ["Hugging Face", "FastAPI", "Chroma DB"] },
+    { "name": "PayguardAI", "url": "https://github.com/afzalali07/PAYGAURD-AI-", "description": "Pre-payment fraud and anomaly detection layer.", "language": "Python", "tags": ["Next.js", "Isolation Forest", "MongoDB"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/afzalali07", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/afzal-ali-k-a-h-459047323/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:afzalalikah@gmail.com", "icon": "mail" }
+  ],
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}

@@ -18,7 +18,7 @@ const query = `query Profile($login:String!) {
       contributionYears
     }
     repositories(first:100, ownerAffiliations:OWNER, privacy:PUBLIC, orderBy:{field:UPDATED_AT,direction:DESC}) {
-      totalCount nodes { name stargazerCount primaryLanguage { name color } languages(first:20, orderBy:SIZE, direction:DESC) { edges { size node { name color } } } }
+      totalCount nodes { name stargazerCount primaryLanguage { name color } languages(first:20, orderBy:{field:SIZE,direction:DESC}) { edges { size node { name color } } } }
     }
     followers { totalCount }
     pullRequests(first:1, states:OPEN) { totalCount }

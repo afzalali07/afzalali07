@@ -6,10 +6,10 @@
   "about": [
     { "message": "Building Scalable Institutional Softwares", "date": "2026" },
     { "message": "Learning Data Science + AI", "date": "2026" },
-    { "message": "shipped Institue Feedback Portal & KR-Production-Management", "date": "2026" },
+    { "message": "shipped Institute Feedback Portal & KR-Production-Management", "date": "2026" },
     { "message": "2026", "date": "2026" }
   ],
-  "stack": ["react", "node", "express", "mongodb", "python", "postgresql", "git", "docker", "java", "c", "javascript", "RAG", "Hugging face transformers", "chromadb"],
+  "stack": ["react", "node", "express", "mongodb", "python", "postgresql", "git", "docker", "java", "c", "javascript", "Hugging face transformers", "chromadb"],
   "projects": [
     { "name": "KR-Mill Production Management", "url": "https://github.com/Syed-git-07/KR-Mill-Exports", "description": "Internal production management for KR Exports, built with Next.js 15, React 19, Tailwind CSS, Prisma, and MySQL", "language": "TypeScript", "tags": ["Next.js", "Prisma", "MySQL"] },
     { "name": "Institute Feedback Portal", "url": "https://github.com/EsakkiDurai105/Eduvault-Ims-Project/tree/feature/academic-feedback", "description": "Support various types of feedbacks such as student feedback, exit surveys etc. Built using React 19, Node.js and MySQL", "language": "JavaScript", "tags": ["React", "Node.js", "MySQL"] },
